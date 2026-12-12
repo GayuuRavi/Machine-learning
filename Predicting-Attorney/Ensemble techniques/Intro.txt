@@ -1,0 +1,32 @@
+Ensemble technique - assembling together
+when choosing sample algorithm - Random forest
+when choosing sample algorithm sequencial - Adaboost
+when choosing different algorithm - stacking
+
+1) Bagging technique (Bootstrap aggregation) - Increases stability
+Random forest Algorithm : Decision tree have growing one decision taking algorithm to increase stability and accuracy. Random forest is built we can build more number of decision trees (value can be provided) say 100 decision trees. with this decision will be made as a majority voting. each decision tree will take random samples for training. Example: if total count is 10000, 500 samples is taken for 1st decision tree and random samples are taken by next decision tree and so on
+a) Sampling with replacement : when samples are taken for decision trees if that samples are put back in the original dataset then all the decision tree will have its freedom to choose the same amount of volume
+
+b) Sampling without replacement : when samples are taken for decision tree then it is not put back on the dataset so each decision tree wil have unique datapoints, so there will be a problem in taking decision as each have its own unique data points
+
+Always use sampling with replacement - Random forest algorithm use sampling with replacement
+Like rows taking different sampling , features (column) sampling is done with same sampling with replacement
+So there wont be over fitting problem or under fitting problem - because if one decision tree is overfitted and other would not be there, as majority is considered
+
+2) Boosting technique - It increase accuracy
+Gradient boost
+Adaboostingc(Adaptive boosting)
+Extreme gradient boost
+Light gradient boost
+Categorical boost
+
+Adaboostingc(Adaptive boosting) : Sequencing algorithm
+Adaboosting does decision tree one at a time (use full samples) and sees what is the accuracy and error percentage, in the next decision tree construction it provides more weightage to the error percentage and try to reduce the error percentage - to reduce misclassification only, same complete 10000 samples passed and to reduce the misclassifications
+When weightage is given to the error percentage it misclassify already predicted true predictions, so there are problem for overfitting sometimes
+
+
+3) Stacking technique 
+Combining multiple algorithms - taking different types of algorithm for predictions (decision tree, logistic algorithm, SVM) so if 2 say yes then yes prediction or no. Majority voting
+Mostly should provide odd, so one will be higher votes
+Not advised as everything will be performing different
+
